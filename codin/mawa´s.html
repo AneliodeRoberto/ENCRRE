@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mawa´s.css">
+    <link rel="shortcut icon" href="mideas/favicon.ico" type="image/x-icon">
+    
+    <title>ENCCRE,Ltd</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">ENCCRE</a>
+            <div class="menu">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+            <ul class="lista_nav">
+                <li><a href="/"></a></li>
+                <li><a href="/">Sobre Nós</a></li>
+                <li><a href="/">Projectos</a></li>
+                <li><a href="/">Serviços</a></li>
+                <li><a href="/">Contactos</a></li>
+            </ul>
+        </nav>
+        <div class="slider">
+
+            <div class="geral">              
+                <!--botoes circulares-->
+                <input type="radio" name="botao-circular" id="botao1" >
+                <input type="radio" name="botao-circular" id="botao2" >
+                <input type="radio" name="botao-circular" id="botao3" >
+                <input type="radio" name="botao-circular" id="botao4" >
+                <!--botoes circulares-->
+
+                <!--imagens que slidaram-->
+                <div class="slides primo">
+                    <picture>
+                        <source media="(max-width: 750px)" srcset="mideas/torreP.jpg" type="image/jpg">
+                        <source media="(max-width: 1050px)" srcset="mideas/torreM.jpg" type="image/jpg">
+                        <img src="mideas/orgc.jpg" alt="">
+                    </picture>
+                </div>
+                <div class="slides">
+                    <picture>
+                        <source media="(max-width: 750px )" srcset="mideas/construtoresP.jpg" type="image/jpg">
+                        <source media="(max-width: 1050px )" srcset="mideas/construtoresM.jpg" type="image/jpg">
+                        <img src="mideas/construtoresG.jpg" alt="construtores">
+                    </picture>
+                </div>
+                <div class="slides">
+                    <picture>
+                        <source media="(max-width: 750px )" srcset="mideas/torresP.jpg" type="img/jpg">
+                        <source media="(max-width: 1050px )" srcset="mideas/torresM.jpg" type="img/jpg">
+                        <img src="mideas/torresG.jpg" alt="torre de media tensao">
+                    </picture>
+                </div>
+                <div class="slides">
+                    <picture>
+                        <source media="(max-width: 750px )" srcset="mideas/construcaoP.jpg" type="img/jpg">
+                        <source media="(max-width: 1050px )" srcset="mideas/construcaoM.jpg" type="img/jpg">
+                        <img src="mideas/construcaoG.jpg" alt="construcao">
+                    </picture>
+                </div>
+                <!--imagens que slidaram-->
+                <!--navegacao auto-->
+                <div class="nauto">
+                    <div class="btn1" ></div>
+                    <div class="btn2" ></div>
+                    <div class="btn3" ></div>
+                    <div class="btn4" ></div>
+                </div>
+            <!--navegacao auto-->
+            </div>
+            <div class="manav">
+                <label for="botao1" class="man"></label>
+                <label for="botao2" class="man"></label>
+                <label for="botao3" class="man"></label>
+                <label for="botao4" class="man"></label>
+            </div>
+            
+        </div>
+        
+     
+    </header>
+
+    <main>
+        <!--bora apresentar a empresa para os visitantes-->
+        <section class="card_container">
+           
+                <div class="card">
+                    <img src="mideas/org.jpg" alt="nem sei" class="side">
+                    <div class="conteu">
+                        <h3>
+                            <span class="laranjas">SOBRE</span>
+                            <span class="pretinhos">NÓS</span>
+                        </h3>
+                        <p class="doctext">
+                            A ENCRRE é uma empresa moçambicana especializada na prestação de serviços multidisciplinares nas areias de engenharia,
+                            com sede no distrito de Inhassoro,província de inhambane.Com abordagem focada na qualidade ,eficiência e inovação ,
+                            a empresa atua nos sectores público e privado,oferecendo soluções técnicas integradas e sustentaveis
+                        </p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="ofetrtas">
+            <section>
+                <h3>
+                    <span class="laranjas">OS</span>
+                    <span class="pretinhos">NOSSOS SERVIÇOs</span>
+                </h3>
+            </section>
+            <!--aqui nos vamos mostrar para os visitantes os nossos servicos,como empresa-->
+            <div class="servicos">
+                <div id="gestao e projectos" class="objectos">
+                    <h3>Gestao de Projectos</h3>
+                </div>
+
+                <div id="execucao de redes electricas" class="objectos">
+                    <h3>Recucao de Redes Electricas</h3>
+                </div>
+
+                <div id="montagem" class="objectos">
+                    <h3>Consultoria</h3>
+                </div>
+
+                <div id="manutencao" class="objectos">
+                    <h3>Reabilitacao de infraestruturas</h3>
+                </div>
+            </div>
+            <!--aqui nos vamos mostrar para os visitantes os nossos servicos,como empresa-->
+            <div id="rodoserves">
+                <button class="botoes" id="servc">Mais servicos</button>
+            </div>
+        </section>
+        
+    </main>
+    <footer id="roda">BMGP2026</footer>
+    <script src="enccre.js"></script>
+</body>
+</html>

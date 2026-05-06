@@ -1,0 +1,454 @@
+html{
+    overflow-x: hidden;
+}
+
+
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    margin: 0px auto; 
+    display: flex;
+    flex-direction: column;
+    align-content: center; 
+    width: 100%; 
+    margin: 0; 
+    padding: 0; 
+    justify-content: center; 
+    align-items: center;
+    background-color: #3a404b49;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+main{
+    margin: 0px auto; 
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-content: center; 
+    width: 100%; 
+    margin: 0; 
+    padding: 0; 
+    justify-content: center; 
+    align-items: center;
+}
+
+/*BOTAO BURGUER E e...e e so isso ,e os links */
+a{
+    color: white;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+a:hover{
+    opacity: 0.7;
+}
+
+.logo{
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin:  auto;
+
+}
+
+
+/*agora seu beta,bora fazer o burguer button*/
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #264055;
+    height: 8vh;
+    width: 100%;
+}
+
+
+nav{
+    margin: 0px 0px 0px 0px;
+    padding: 0%;
+}
+
+.lista_nav{
+    padding: 0px 0px 0px 5px;
+}
+
+.lista_nav li{
+    margin-left: 32px;
+    display: none;
+
+}
+
+.menu{
+    cursor: pointer;
+    display: none;
+    z-index: 15;
+}
+
+.menu div{
+    width: 32px;
+    height: 2px;
+    background-color: #fff;
+    margin: 8px;
+    margin-right: 1px;
+    transition: 0.3s;
+}
+
+@media (max-width: 1050px) {
+    .lista_nav{
+        position: fixed;
+        top: 0;
+        right: 0px;
+        width: 25vw;
+        height: 100%;
+        background-color: #264055;
+        flex-direction: column;
+        justify-content: space-around;
+        z-index: 10;
+        margin-top: 0px;
+        transform: translateX(100%);
+        overflow-x: hidden;
+        transition: transform 0.3s ease-in-out;
+        margin-right: 0px;
+    }
+
+    .lista_nav li{
+        margin-top: 60px;
+        margin-left: 0;
+        opacity: 0;
+        display: block;
+
+    }
+
+    .lista_nav li:not(:first-child){
+        margin-top: 20px;
+    }
+
+    .menu{
+        display: block;
+        margin-right: 5px;
+    }
+}
+
+.lista_nav.active{
+    transform: translateX(0);
+    
+}
+
+@keyframes lista_navFade {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.menu.active .line1{
+   transform: rotate(-45deg) translate(-8px, 8px); 
+}
+.menu.active .line2{
+    opacity: 0;
+}
+.menu.active .line3{
+    transform: rotate(45deg) translate(-5px, -7px); 
+
+}
+/*botao burguer terminado bora para o slider*/
+header{ 
+    margin: 0px auto; 
+    display: flex;
+    flex-direction: column;
+    align-content: center; 
+    width: 100%; 
+    margin: 0; 
+    padding: 0; 
+    justify-content: center; 
+    align-items: center;
+ } 
+
+
+
+
+.slider{
+    margin: 0px auto; 
+    padding: 0px; 
+    width: 100%; 
+    height: 400px; 
+    overflow: hidden; 
+   
+ } 
+
+
+.geral{
+    width: 400%; 
+    height: 250px; 
+    display: flex; 
+} 
+
+
+.geral input{
+    display: none;
+}
+
+.slides{
+    width: 25%;
+    height: 250px;
+    position: relative;
+    object-fit: cover;
+    transition: 2s;
+}
+
+.slides picture img{
+    width: 100%;
+    height: 250px;
+    position: relative;
+    object-fit:fill;
+    object-position: top;
+    z-index: 1;
+}
+
+
+.manav{
+    position: absolute;
+    width: 100%;
+    margin-top: -17px;
+    display: flex;
+    justify-content: center;
+}
+
+.man{
+    border: 2px solid #ff8c00;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+    z-index: 20;
+}
+
+.man:not(:last-child){
+    margin-right: 10%;
+}
+
+.man:hover{
+    background-color: #ff8c00;
+}
+
+#botao1:checked ~.primo{
+    margin-left: 0;
+}
+
+#botao2:checked ~.primo{
+    margin-left: -25%;
+}
+
+#botao3:checked ~.primo{
+    margin-left: -50%;
+}
+
+#botao4:checked ~.primo{
+    margin-left: -75%;
+}
+
+.nauto div{
+    border: 2px solid #ff8c00;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+    z-index: 20;
+}
+
+.nauto{
+    position: absolute;
+    width: 100%;
+    margin-top: 232px;
+    display: flex;
+    justify-content: center;
+}
+
+.nauto div:not(:last-child){
+    margin-right: 10%;
+}
+
+#botao1:checked ~ .nauto .btn1{
+    background-color: #ff8c00;
+}
+
+#botao2:checked ~ .nauto .btn2{
+    background-color: #ff8c00;
+}
+
+#botao3:checked ~ .nauto .btn3{
+    background-color: #ff8c00;
+}
+
+#botao4:checked ~ .nauto .btn4{
+    background-color: #ff8c00;
+}
+
+/*com os sliders terminados esta na hora de passarmos para o passo seguinte que seria configurar os botoes do site*/
+
+.ofertas{
+    display: flex;
+    align-items: center;
+}
+
+.rodoserves{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.botoes{
+    margin: 5px auto 20px auto;
+    background-color: #ff8c00;
+    color:  white;
+    padding: auto;
+    width: 250px;
+    height: 30px;
+    outline: #ff8c00;
+    align-content: center;
+    border: none;
+    border-radius: 5px;
+    padding: 3PX;
+    position: absolute;
+    right: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+
+
+}
+
+.botoes:not(:last-child){
+    margin-bottom: auto;
+}
+
+
+/*pronto,ja terminamos de brincar e movezinha do bloodsinho,agora esta na hora de irmos para o
+ conteuo que mostraremos para os pangares que voces chamam de visitantes*/
+ /*desculpem qualquer coisa,eque estou estressado*/
+.card_container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100vw;
+    height: auto;
+    padding: 10;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    
+}
+
+.card{
+    width: 80%;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.336);
+    margin: 10px;
+    margin-top: 10px;
+}
+.card img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    float: right;
+    margin: 10px 10px;
+    border-radius: 10px;
+}
+
+.conteu{
+    margin-left: 10px;
+    text-align: justify;
+}
+
+@media  (max-width: 750px) {
+    .card_container{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100vw;
+        overflow: hidden;
+
+        
+    }
+
+    .card{
+        width: 100vw;
+        background-color: white;
+        margin: 0%;
+        box-shadow: rgba(0, 0, 0, 0.336);
+    }
+    .card img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        float: right;
+        border-radius: 10px;
+        margin: 0%;
+    }
+
+    .conteu{
+        margin-left: 10px;
+        text-align: justify;
+    }
+}
+/*olha, terminamos de brincar com com o sobre nos,agora esta na hora de mexer em um outro bagulhinho*/
+
+
+.servicos{
+    margin: 0 ;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+ }
+
+
+ .objectos{
+    margin-top: 40px;
+    margin-bottom: 0px;
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+    background-color:  rgb(255, 255, 255);
+    padding: 16px;
+ }
+
+ .objectos h3{
+    font-size: 28px;
+    margin-bottom: 8px;
+ }
+.objectos p{
+    color: #3a404b49;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+
+
+ #roda{
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 0px ;
+    width: 100%;
+    text-align: center;
+    text-size-adjust: 12pt;
+ }
+
